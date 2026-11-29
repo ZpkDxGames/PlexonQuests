@@ -2,7 +2,7 @@
 
 [![Build](https://github.com/ZpkDxGames/PlexonQuests/actions/workflows/build.yml/badge.svg)](https://github.com/ZpkDxGames/PlexonQuests/actions/workflows/build.yml)
 
-PlexonQuests **4.2.0** is a join-based quest board for Paper 26.2 / Java 25. It preserves the mature 4.1 objective, persistence, reward-transaction, PlexonCore provenance and integration architecture while changing normal participation to explicit player choice.
+PlexonQuests is a join-based quest board for Paper 26.2 / Java 25. It preserves the mature 4.1 objective, persistence, reward-transaction, PlexonCore provenance and integration architecture while making normal participation an explicit player choice. [Release 4.2.2](https://github.com/ZpkDxGames/PlexonQuests/releases/tag/v4.2.2) fixes navigation from the current quest details back to the board.
 
 > PlexonQuests 4.2 no longer automatically starts normal quests. Players choose a quest from `/quests`, and only one normal quest runs at a time by default.
 
@@ -62,7 +62,7 @@ mvn -B -ntp clean verify
 
 Canonical CI verifies ancestry, Java class major 69, exact Paper/PlexonCore boundaries, a non-empty all-green test suite, installable JAR structure, bundled SQLite, relocated FastUtil, provided-dependency non-shading, SHA-256, test summary, provenance and whitespace.
 
-Stable publication accepts exact current `main`, rebuilds/tests it, publishes `PlexonQuests-4.2.0.jar` plus `SHA256SUMS.txt`, `TEST_SUMMARY.txt` and `PROVENANCE.txt`, then re-downloads/verifies public assets. This does not imply live PlexonCraft/Spark certification.
+The [4.2.2 release](https://github.com/ZpkDxGames/PlexonQuests/releases/tag/v4.2.2) publishes `PlexonQuests-4.2.2.jar`, `SHA256SUMS.txt`, `TEST_SUMMARY.txt`, and `PROVENANCE.txt`. Inspect the provenance and verify the archive checksum before installing. See the release notes for the scope of verification.
 
 Rollback baseline: `v4.1.0` (`3b0082bc181b3765e7cdb2bf4e9ce6c72206b896`).
 
